@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Hobbyist to $3K/Month: My Bearded Dragon Journey</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Merriweather', Georgia, serif;
+            line-height: 1.9;
+            color: #333;
+            background: #fdfcfb;
+        }
+        
+        .header-image {
+            height: 500px;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), 
+                        url('data:image/svg+xml,<svg width="1200" height="500" xmlns="http://www.w3.org/2000/svg"><rect width="1200" height="500" fill="%23c69c6d"/><text x="600" y="250" font-size="120" text-anchor="middle" fill="white" opacity="0.3">🐉</text></svg>');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        
+        .header-content p {
+            font-size: 1.5rem;
+            font-style: italic;
+        }
+        
+        .article {
+            max-width: 800px;
+            margin: -100px auto 0;
+            background: white;
+            padding: 80px 60px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .article h2 {
+            font-size: 2.5rem;
+            margin: 60px 0 30px;
+            color: #c69c6d;
+            font-weight: 400;
+        }
+        
+        .article p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            color: #555;
+        }
+        
+        .story-intro {
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #888;
+            border-left: 5px solid #c69c6d;
+            padding-left: 30px;
+            margin: 40px 0;
+        }
+        
+        .highlight-box {
+            background: #f9f6f2;
+            padding: 40px;
+            margin: 50px 0;
+            border: 2px solid #c69c6d;
+            border-radius: 10px;
+        }
+        
+        .highlight-box h3 {
+            font-size: 2rem;
+            color: #c69c6d;
+            margin-bottom: 20px;
+        }
+        
+        .number-stat {
+            text-align: center;
+            margin: 60px 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #c69c6d 0%, #a67c52 100%);
+            color: white;
+            border-radius: 10px;
+        }
+        
+        .number-stat .big {
+            font-size: 5rem;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .number-stat .label {
+            font-size: 1.3rem;
+        }
+        
+        .timeline {
+            margin: 60px 0;
+        }
+        
+        .timeline-item {
+            padding: 30px;
+            margin: 30px 0;
+            border-left: 4px solid #c69c6d;
+            position: relative;
+        }
+        
+        .timeline-item:before {
+            content: "";
+            width: 20px;
+            height: 20px;
+            background: #c69c6d;
+            border-radius: 50%;
+            position: absolute;
+            left: -12px;
+            top: 30px;
+        }
+        
+        .timeline-item h4 {
+            font-size: 1.5rem;
+            color: #c69c6d;
+            margin-bottom: 15px;
+        }
+        
+        .cta-story {
+            background: #c69c6d;
+            color: white;
+            padding: 80px 60px;
+            text-align: center;
+            margin: 80px -60px -80px;
+        }
+        
+        .cta-story h3 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #c69c6d;
+            padding: 20px 60px;
+            font-size: 1.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+        }
+        
+        .author-note {
+            background: #f0f0f0;
+            padding: 30px;
+            margin: 50px 0;
+            border-radius: 10px;
+            font-style: italic;
+        }
+        
+        .lesson-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+        
+        .lesson-list li {
+            padding: 20px;
+            margin: 15px 0;
+            background: #f9f6f2;
+            border-left: 5px solid #c69c6d;
+            font-size: 1.1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2rem;
+            }
+            
+            .article {
+                padding: 40px 30px;
+                margin-top: -50px;
+            }
+            
+            .cta-story {
+                margin: 60px -30px -40px;
+                padding: 60px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header-image">
+        <div class="header-content">
+            <h1>The $27 Decision That Changed Everything</h1>
+            <p>How I Built a $3,000/Month Income Breeding Bearded Dragons</p>
+        </div>
+    </div>
+
+    <div class="article">
+        
+        <div class="story-intro">
+            Two years ago, I was stuck in a dead-end job, dreaming about financial freedom. Today, I work from home, doing something I love, earning more than I ever thought possible. This is my story...
+        </div>
+
+        <h2>Chapter 1: The Discovery</h2>
+        
+        <p>It started with a simple visit to a pet store. I saw a bearded dragon for $150 and thought, "People actually pay that much?" That question led me down a rabbit hole.</p>
+
+        <p>After weeks of research, I discovered something incredible: breeding bearded dragons wasn't just possible — it was profitable. Really profitable.</p>
+
+        <div class="number-stat">
+            <div class="label">Average selling price per dragon</div>
+            <div class="big">$125</div>
+            <div class="label">From a $50 breeding investment</div>
+        </div>
+
+        <h2>Chapter 2: Taking the Leap</h2>
+
+        <p>I'll be honest — I was scared. I had zero experience with reptiles. But I found a comprehensive guide that walked me through everything step-by-step. For just $27, I learned the entire system.</p>
+
+        <div class="highlight-box">
+            <h3>What I Learned</h3>
+            <ul class="lesson-list">
+                <li>How to choose healthy breeding pairs that produce beautiful offspring</li>
+                <li>The exact habitat setup that keeps dragons healthy and breeding consistently</li>
+                <li>Feeding protocols that professionals use (this alone saved me thousands in vet bills)</li>
+                <li>The 3-month breeding cycle that maximizes profits without overworking the animals</li>
+                <li>Where to sell for premium prices (hint: it's not pet stores)</li>
+            </ul>
+        </div>
+
+        <h2>Chapter 3: The Timeline</h2>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>Month 1: Setup</h4>
+                <p>Bought my first breeding pair and set up their habitat. Initial investment: $450 total.</p>
+            </div>
+            
+            <div class="timeline-item">
+                <h4>Month 2: First Eggs</h4>
+                <p>My female laid her first clutch. 18 eggs! I was terrified and excited.</p>
+            </div>
+            
+            <div class="timeline-item">
+                <h4>Month 4: First Sales</h4>
+                <p>Sold 12 healthy babies at $100 each. Made $1,200. My hands were shaking.</p>
+            </div>
+            
+            <div class="timeline-item">
+                <h4>Month 8: Scaled Up</h4>
+                <p>Added two more breeding pairs. Monthly income hit $2,000.</p>
+            </div>
+            
+            <div class="timeline-item">
+                <h4>Today: Full-Time</h4>
+                <p>Quit my job. Now earning $3,000-4,000/month doing what I love. Never looking back.</p>
+            </div>
+        </div>
+
+        <h2>Chapter 4: What Nobody Tells You</h2>
+
+        <p>Here's the truth: This isn't a get-rich-quick scheme. It takes work. But it's simple, manageable work that you can do in a few hours a week.</p>
+
+        <div class="author-note">
+            "The best part? I'm not glued to a computer. I'm not dealing with difficult customers or demanding bosses. I'm working with animals I care about, on my own schedule, from my own home. That's freedom."
+        </div>
+
+        <p>Most people who try this fail because they don't have the right information. They make expensive mistakes, lose money, and give up. The guide I used helped me avoid every single one of those pitfalls.</p>
+
+        <h2>Chapter 5: Your Turn</h2>
+
+        <p>I'm not special. I'm not a reptile expert. I'm just someone who took a chance on a $27 guide and followed the instructions.</p>
+
+        <p>If you're tired of the 9-to-5 grind... If you want to build something of your own... If you love animals and want to turn that passion into profit... this could be your answer.</p>
+
+        <div class="cta-story">
+            <h3>Start Your Own Dragon Breeding Journey</h3>
+            <p style="font-size: 1.2rem; margin: 30px 0;">Get the same complete guide that helped me build a $3,000/month business</p>
+            <a href="#start" class="cta-button">Get The Guide — Just $27</a>
+            <p style="margin-top: 30px; font-size: 1rem; opacity: 0.9;">✓ Instant access ✓ 30-day guarantee ✓ Start today</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
